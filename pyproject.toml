@@ -26,7 +26,7 @@ classifiers = [
 dynamic = ["version"]
 
 [dependency-groups]
-dev = ["pytest>=9.2.0", "ruff>=0.17.6", "prek>=0.5.12"]
+dev = ["pytest>=9.2.0", "ruff>=0.17.6", "prek>=0.6.0"]
 build = ["maturin>=1.16.0,<2"]
 
 [project.urls]
