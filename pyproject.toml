@@ -27,7 +27,7 @@ dynamic = ["version"]
 
 [dependency-groups]
 dev = ["pytest>=9.2.0", "ruff>=0.17.8", "prek>=0.6.2"]
-build = ["maturin>=1.16.0,<2"]
+build = ["maturin>=1.17.0,<2"]
 
 [project.urls]
 Homepage = "https://github.com/isaac-cf-wong/bibsync"
